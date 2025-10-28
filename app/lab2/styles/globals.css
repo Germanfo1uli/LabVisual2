@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+#__next {
+    margin: 0;
+    padding: 0;
+}
+
+.ant-layout {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.ant-card {
+    border-radius: 12px;
+}
+
+.ant-tabs-top > .ant-tabs-nav {
+    margin: 0;
+}
+
+.ant-tabs-content-holder {
+    padding: 0 24px 24px 24px;
+}
+
+.ant-card-body {
+    overflow: hidden;
+}
+
+.g2-html-annotation {
+    font-size: 12px !important;
+}
+
+@media (max-width: 768px) {
+    .ant-tabs-content-holder {
+        padding: 0 16px 16px 16px;
+    }
+
+    .ant-card {
+        margin: 8px 0;
+    }
+
+    .ant-tabs-tab {
+        padding: 8px 12px !important;
+    }
+}
+
+.project-form .ant-form-item {
+    margin-bottom: 16px;
+}
+
+.project-form .ant-form-item-label > label {
+    font-weight: 500;
+}
+
+.ant-statistic-content {
+    font-size: 24px;
+}
+
+.ant-card,
+.ant-btn,
+.ant-input,
+.ant-select-selector,
+.ant-picker {
+    transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.ant-btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(24, 144, 255, 0.4);
+}
+
+.g2-tooltip {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    border-radius: 6px !important;
+}
